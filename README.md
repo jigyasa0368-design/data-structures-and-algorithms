@@ -9,6 +9,7 @@ Solving at least one DSA problem daily to build strong problem-solving skills. I
 | [0215-kth-largest-element-in-an-array](https://github.com/jigyasa0368-design/data-structures-and-algorithms/tree/master/0215-kth-largest-element-in-an-array) |
 | [0303-range-sum-query-immutable](https://github.com/jigyasa0368-design/data-structures-and-algorithms/tree/master/0303-range-sum-query-immutable) |
 | [0347-top-k-frequent-elements](https://github.com/jigyasa0368-design/data-structures-and-algorithms/tree/master/0347-top-k-frequent-elements) |
+| [0560-subarray-sum-equals-k](https://github.com/jigyasa0368-design/data-structures-and-algorithms/tree/master/0560-subarray-sum-equals-k) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -33,6 +34,7 @@ Solving at least one DSA problem daily to build strong problem-solving skills. I
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/jigyasa0368-design/data-structures-and-algorithms/tree/master/0347-top-k-frequent-elements) |
+| [0560-subarray-sum-equals-k](https://github.com/jigyasa0368-design/data-structures-and-algorithms/tree/master/0560-subarray-sum-equals-k) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -49,4 +51,5 @@ Solving at least one DSA problem daily to build strong problem-solving skills. I
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/jigyasa0368-design/data-structures-and-algorithms/tree/master/0303-range-sum-query-immutable) |
+| [0560-subarray-sum-equals-k](https://github.com/jigyasa0368-design/data-structures-and-algorithms/tree/master/0560-subarray-sum-equals-k) |
 <!---LeetCode Topics End-->
