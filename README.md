@@ -7,6 +7,7 @@ Solving at least one DSA problem daily to build strong problem-solving skills. I
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/jigyasa0368-design/data-structures-and-algorithms/tree/master/0215-kth-largest-element-in-an-array) |
+| [0238-product-of-array-except-self](https://github.com/jigyasa0368-design/data-structures-and-algorithms/tree/master/0238-product-of-array-except-self) |
 | [0303-range-sum-query-immutable](https://github.com/jigyasa0368-design/data-structures-and-algorithms/tree/master/0303-range-sum-query-immutable) |
 | [0347-top-k-frequent-elements](https://github.com/jigyasa0368-design/data-structures-and-algorithms/tree/master/0347-top-k-frequent-elements) |
 | [0525-contiguous-array](https://github.com/jigyasa0368-design/data-structures-and-algorithms/tree/master/0525-contiguous-array) |
@@ -52,6 +53,7 @@ Solving at least one DSA problem daily to build strong problem-solving skills. I
 ## Prefix Sum
 |  |
 | ------- |
+| [0238-product-of-array-except-self](https://github.com/jigyasa0368-design/data-structures-and-algorithms/tree/master/0238-product-of-array-except-self) |
 | [0303-range-sum-query-immutable](https://github.com/jigyasa0368-design/data-structures-and-algorithms/tree/master/0303-range-sum-query-immutable) |
 | [0525-contiguous-array](https://github.com/jigyasa0368-design/data-structures-and-algorithms/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/jigyasa0368-design/data-structures-and-algorithms/tree/master/0560-subarray-sum-equals-k) |
