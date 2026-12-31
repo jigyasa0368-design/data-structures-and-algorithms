@@ -7,6 +7,7 @@ Solving at least one DSA problem daily to build strong problem-solving skills. I
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/jigyasa0368-design/data-structures-and-algorithms/tree/master/0011-container-with-most-water) |
+| [0042-trapping-rain-water](https://github.com/jigyasa0368-design/data-structures-and-algorithms/tree/master/0042-trapping-rain-water) |
 | [0215-kth-largest-element-in-an-array](https://github.com/jigyasa0368-design/data-structures-and-algorithms/tree/master/0215-kth-largest-element-in-an-array) |
 | [0238-product-of-array-except-self](https://github.com/jigyasa0368-design/data-structures-and-algorithms/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/jigyasa0368-design/data-structures-and-algorithms/tree/master/0283-move-zeroes) |
@@ -65,9 +66,22 @@ Solving at least one DSA problem daily to build strong problem-solving skills. I
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/jigyasa0368-design/data-structures-and-algorithms/tree/master/0011-container-with-most-water) |
+| [0042-trapping-rain-water](https://github.com/jigyasa0368-design/data-structures-and-algorithms/tree/master/0042-trapping-rain-water) |
 | [0283-move-zeroes](https://github.com/jigyasa0368-design/data-structures-and-algorithms/tree/master/0283-move-zeroes) |
 ## Greedy
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/jigyasa0368-design/data-structures-and-algorithms/tree/master/0011-container-with-most-water) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/jigyasa0368-design/data-structures-and-algorithms/tree/master/0042-trapping-rain-water) |
+## Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/jigyasa0368-design/data-structures-and-algorithms/tree/master/0042-trapping-rain-water) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/jigyasa0368-design/data-structures-and-algorithms/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
