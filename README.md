@@ -67,6 +67,7 @@ Solving at least one DSA problem daily to build strong problem-solving skills. I
 | ------- |
 | [0011-container-with-most-water](https://github.com/jigyasa0368-design/data-structures-and-algorithms/tree/master/0011-container-with-most-water) |
 | [0042-trapping-rain-water](https://github.com/jigyasa0368-design/data-structures-and-algorithms/tree/master/0042-trapping-rain-water) |
+| [0125-valid-palindrome](https://github.com/jigyasa0368-design/data-structures-and-algorithms/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/jigyasa0368-design/data-structures-and-algorithms/tree/master/0283-move-zeroes) |
 ## Greedy
 |  |
@@ -84,4 +85,8 @@ Solving at least one DSA problem daily to build strong problem-solving skills. I
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/jigyasa0368-design/data-structures-and-algorithms/tree/master/0042-trapping-rain-water) |
+## String
+|  |
+| ------- |
+| [0125-valid-palindrome](https://github.com/jigyasa0368-design/data-structures-and-algorithms/tree/master/0125-valid-palindrome) |
 <!---LeetCode Topics End-->
